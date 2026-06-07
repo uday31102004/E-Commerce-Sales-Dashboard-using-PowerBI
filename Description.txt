@@ -1,0 +1,1 @@
+An interactive E-Commerce Sales Dashboard developed using Power BI to analyze and visualize sales performance across different regions, categories, products, customer segments, and shipping types. The dashboard helps in identifying business trends, monitoring KPIs, and generating actionable insights for decision-making.
